@@ -1,4 +1,5 @@
 
+import BaseModel from './BaseModel.js';
 import { connection } from '../config/db.js'
 
 const userModel = {
