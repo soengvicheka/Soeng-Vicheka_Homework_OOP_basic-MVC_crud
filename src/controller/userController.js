@@ -1,4 +1,5 @@
 
+import BaseController from './BaseController.js'
 import userModel from '../model/userModel.js'
 
 const userController = {
